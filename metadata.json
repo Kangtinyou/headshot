@@ -1,0 +1,5 @@
+{
+  "name": "AI Professional Headshot Generator",
+  "description": "Upload a photo of yourself, choose a professional template, and let AI generate a high-quality headshot for your resume, website, or corporate profile. This tool reconstructs your face and body to match the selected clothing and pose.",
+  "requestFramePermissions": []
+}
